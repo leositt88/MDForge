@@ -29,6 +29,10 @@ over USB, sign the disc with the deck's own secure-session command, and play it 
 
 ## Installing
 
+**Requirements:** universal binary (Apple Silicon + Intel), macOS 13.0 (Monterey)
+or newer, Sony NetMD/Hi-MD USB deck. NetMD LP2/LP4 modes need Apple Silicon
+(their ATRAC3 encoder has no Intel slice yet); every other mode is universal.
+
 1. Download the zip from **Releases** (app + signing helper + how-to).
 2. Drag `MDForge.app` into *Applications* (delete older copies first).
 3. If macOS blocks it: right-click → Open, or System Settings → Privacy & Security.
@@ -66,5 +70,5 @@ their licenses so their sources remain obtainable from their own projects.
 
 ## Version
 
-Current release: **1.8.18 (build 104)** — see Releases for the pack and manual.
+Current release: **1.8.21 (build 107)** — universal (Intel + Apple Silicon); see Releases for the pack and manual.
 See [CHANGELOG.md](CHANGELOG.md) for the full version history.
