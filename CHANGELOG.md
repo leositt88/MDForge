@@ -1,5 +1,16 @@
 # MDForge changelog
 
+## 1.8.21 (build 107) — UNIVERSAL build (Apple Silicon + Intel)
+- App binary, `himdcli`, `mdlame`, `atrac3p-enc` and `ffmpeg-lite` are now
+  **universal (arm64 + x86_64)**, minimum macOS 13.0 on both slices — one pack
+  runs on every supported Mac.
+- x86_64 slices built by cross-compiling the whole dependency tree
+  (glib/pcre2/libffi/libmad/libsndfile/json-c/libgcrypt/libusb) and every
+  helper; ffmpeg's configure needed `--cpu=x86_64` (it otherwise picked NEON
+  from the build host's `uname -m`).
+- Known gap: `atrac-encode` (NetMD LP2/LP4, Rust) has no x86_64 slice — those
+  two modes remain Apple-Silicon-only in this pack; everything else is universal.
+
 ## 1.8.20 (build 106) — old-macOS build, complete
 - **Every bundled binary now targets macOS 13.0 (Monterey) minimum.** Previously
   `himdcli`, `mdlame`, `atrac3p-enc` and `ffmpeg-lite` carried no minimum-version
