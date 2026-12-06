@@ -1,0 +1,58 @@
+# MDForge changelog
+
+## 1.8.20 (build 106) — old-macOS build, complete
+- **Every bundled binary now targets macOS 13.0 (Monterey) minimum.** Previously
+  `himdcli`, `mdlame`, `atrac3p-enc` and `ffmpeg-lite` carried no minimum-version
+  floor (built against the macOS 27.2 SDK), so older macOS refused to load them.
+- `ffmpeg-lite` rebuilt from the vendored tree with its original configuration —
+  including the Sony ATRAC decoders (atrac1/atrac3/atrac3p/atrac9) used for
+  in-app playback of disc dumps — at min macOS 13.0.
+- Release published on the public repo with the RH1 test pack attached.
+
+## 1.8.19 (build 105) — old-macOS build, stage 1
+- `himdcli` (signing + diagnostics), `mdlame` (MP3 encoder) and `atrac3p-enc`
+  (ATRAC3+ encoder) rebuilt with `-mmacosx-version-min=13.0`.
+- `atracdenc` build fix: the PCM-I/O link line referenced `SNDFILE_LIBRARIES`
+  (never populated by the find module) instead of `SNDFILE_LIBRARY`, so
+  libsndfile never reached the linker; architecture list is now controllable
+  via `-DMDFORGE_AT3_ARCHS` (default keeps the project's universal setting).
+
+## 1.8.18 (build 104)
+- Mode picker trimmed to the six supported modes: SP / LP2 / LP4 / MP3 /
+  Hi-MD SP / Hi-MD LP.
+- "Erase / format the disc" merged into one group with a Normal-MD / Hi-MD
+  choice; Hi-MD fast-write against a Normal-MD disc now explains why it cannot
+  work instead of grey-ing out silently.
+
+## 1.8.17 (build 103)
+- Extra bitrate choices available in an expandable menu (kept Codable/CLI
+  compatible while hidden from the main picker).
+
+## 1.8.16 (build 102)
+- Hi-MD re-format support, MP3 labelling, playback toggles.
+
+## 1.8.15 (build 101)
+- Queue counter (tracks / total time / done), shift-click range select and
+  Select All / Clear in the library list.
+- Hi-MD space guard: recording stops and falls through to auto-sign when the
+  disc runs out; Hi-MD disc rename restored.
+
+## 1.8.14 (build 100)
+- Auto-sign: Hi-MD ATRAC recordings are signed for deck playback automatically
+  (toggleable, on by default).
+
+## 1.8.13 (build 99)
+- The deck's ATRAC playback gate (bit 0x08 in the track codec-info record) is
+  written by the uploader, so new tracks play without a manual patch.
+
+## 1.8.8 (build 94)
+- Track keys: each track now stores a real random wrapped key (MgrCK) instead
+  of zeros — fixes the deck's "Audio File Error" on ATRAC3+ tracks. Added
+  `himdcli verifymacs` for offline MAC verification against the deck's
+  key derivation.
+
+## Known limitations (1.8.20)
+- Intel (x86_64) slices are not included yet; the pack is Apple Silicon with
+  macOS 13.0 minimum. Universal build pending.
+- Deck-side Hi-MD *format* remains impossible over USB from macOS (deck-only
+  operation); Normal-MD erase works over USB.

@@ -67,3 +67,4 @@ their licenses so their sources remain obtainable from their own projects.
 ## Version
 
 Current release: **1.8.18 (build 104)** — see Releases for the pack and manual.
+See [CHANGELOG.md](CHANGELOG.md) for the full version history.
