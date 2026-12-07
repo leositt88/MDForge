@@ -70,5 +70,5 @@ their licenses so their sources remain obtainable from their own projects.
 
 ## Version
 
-Current release: **1.8.21 (build 107)** — universal (Intel + Apple Silicon); see Releases for the pack and manual.
+Current release: **1.8.22 (build 108)** — universal (Intel + Apple Silicon); see Releases for the pack and manual.
 See [CHANGELOG.md](CHANGELOG.md) for the full version history.

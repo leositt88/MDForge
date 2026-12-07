@@ -1,5 +1,17 @@
 # MDForge changelog
 
+## 1.8.22 (build 108) — Normal-MD disc mode back
+- The Disc tab now handles **Normal MD** discs too: when the deck is connected
+  in NetMD mode with a disc inserted, the tab lists the disc TOC — track
+  numbers, titles, durations and SP/LP2/LP4 encoding — read over USB with
+  `netmd_get_track_info`.
+- Deck-side transport in the Disc tab: Prev / Play / Pause / Stop / Next, plus
+  a per-track **Play** that jumps the deck to that track and starts it.
+- Honest limitation stated in the UI: Normal-MD audio is **not** streamed over
+  USB (NetMD protocol limitation), so Normal-MD tracks play on the deck itself
+  (headphone/line out); Hi-MD discs remain file-based and play in the Mac
+  player as before.
+
 ## 1.8.21 (build 107) — UNIVERSAL build (Apple Silicon + Intel)
 - App binary, `himdcli`, `mdlame`, `atrac3p-enc` and `ffmpeg-lite` are now
   **universal (arm64 + x86_64)**, minimum macOS 13.0 on both slices — one pack
