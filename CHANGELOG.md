@@ -1,5 +1,11 @@
 # MDForge changelog
 
+## 1.8.23 (build 109) — universal app binary restored
+- 1.8.22's packaged app binary was arm64-only (the helpers were universal);
+  the x86_64 slice was missing because the pack step rebuilt the app for the
+  host arch without re-lipo-ing. 1.8.23 ships the app as a true universal
+  binary again — same features, including Normal-MD disc mode.
+
 ## 1.8.22 (build 108) — Normal-MD disc mode back
 - The Disc tab now handles **Normal MD** discs too: when the deck is connected
   in NetMD mode with a disc inserted, the tab lists the disc TOC — track
