@@ -1,5 +1,21 @@
 # MDForge changelog
 
+## 1.8.27 (build 113) — verified deck play + row-tap playback
+- **Normal-MD deck play verified**: play success is reported only when the
+  deck's playhead actually moves (two samples 1.2 s apart). A frozen playhead
+  gets one automatic stop→set-track→play retry, then an explicit
+  "play ACKed but the deck never started (playhead frozen)" error with the raw
+  libnetmd code. The status line / Log tab now distinguish "playhead
+  confirmed", a deck refusal with its exact error + code, and the frozen case.
+- Normal-MD audio is deck-side only (never crosses USB): if the log confirms
+  play but nothing is heard, check the deck display, headphone jack and deck
+  volume — Mac speakers can never carry it.
+- Normal-MD TOC rows are tap-to-play (same as the Play button); Hi-MD Disc
+  rows: tap the live row to pause/resume, any other row switches straight to
+  it; removed a duplicate tap handler that could swallow Disc-list clicks.
+- New headless QA hook `--switchprobe <a> <b>`: proves switching while
+  playing needs no Stop-then-Play.
+
 ## 1.8.26 (build 112) — deck-play evidence + observable play window
 - `--deckplay` trace (run on hardware 2026-12-08): TOC, set-track (0x50) and
   play (0xC3/0x75) all return ACCEPTED from the MZ-RH1 — the USB path and the
