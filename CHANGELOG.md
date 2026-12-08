@@ -1,5 +1,17 @@
 # MDForge changelog
 
+## 1.8.28 (build 114) — recorded badge + deck-LCD player bar
+- **Recorded-to-disc badge**: your cd_icon artwork (bundled as recorded-icon.png)
+  shows on an album card and on song rows once that song has been recorded to a
+  MiniDisc — either because a transfer of it completed, or because its title
+  matches a track on a mounted Hi-MD disc. Persisted in Application Support.
+- **Player bar restyled as an MD-deck display**: near-black LCD panel with cyan
+  monospaced uppercase title and time readouts around the transport controls,
+  matching the deck's front-panel look you asked for.
+
+## 1.8.26 (build 112) — deck-play evidence + observable play window
+# MDForge changelog
+
 ## 1.8.27 (build 113) — verified deck play + row-tap playback
 - **Normal-MD deck play verified**: play success is reported only when the
   deck's playhead actually moves (two samples 1.2 s apart). A frozen playhead
