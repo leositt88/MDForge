@@ -1,5 +1,14 @@
 # MDForge changelog
 
+## 1.8.24 (build 110) — deck-play hardening + switch-on-select
+- **Normal-MD deck playback hardened**: set-track → 150 ms settle → play, one
+  retry with a longer settle on NAK, USB lock around TOC/play/transport so the
+  2 s device poll can't interleave with a command, and exact deck error strings
+  logged to the app Log tab.
+- **Switch-on-select**: while a playback session is active, plain-clicking
+  another song in the Library or the Hi-MD Disc tab plays it immediately —
+  no Stop-then-Play dance (shift/cmd-click still select-only).
+
 ## 1.8.23 (build 109) — universal app binary restored
 - 1.8.22's packaged app binary was arm64-only (the helpers were universal);
   the x86_64 slice was missing because the pack step rebuilt the app for the
