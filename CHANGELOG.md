@@ -1,5 +1,13 @@
 # MDForge changelog
 
+## 1.8.26 (build 112) — deck-play evidence + observable play window
+- `--deckplay` trace (run on hardware 2026-12-08): TOC, set-track (0x50) and
+  play (0xC3/0x75) all return ACCEPTED from the MZ-RH1 — the USB path and the
+  playback commands are proven good end to end.
+- The probe now holds a 10 s play window with hints (watch the deck display,
+  headphones in the jack) instead of stopping after 1.5 s, so USB-initiated
+  playback can be observed and heard.
+
 ## 1.8.25 (build 111) — deck-play diagnostics
 - On-screen status line in the Normal-MD view shows the last deck command
   result (ACK or the deck's exact error) without opening the Log tab.
