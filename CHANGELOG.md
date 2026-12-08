@@ -1,5 +1,12 @@
 # MDForge changelog
 
+## 1.8.25 (build 111) — deck-play diagnostics
+- On-screen status line in the Normal-MD view shows the last deck command
+  result (ACK or the deck's exact error) without opening the Log tab.
+- Terminal probe `MDForge --deckplay [track]`: connects, prints the TOC,
+  runs set-track+play with the libnetmd exchange at DEBUG level, then stops —
+  a refusing deck answers verbatim instead of staying silent.
+
 ## 1.8.24 (build 110) — deck-play hardening + switch-on-select
 - **Normal-MD deck playback hardened**: set-track → 150 ms settle → play, one
   retry with a longer settle on NAK, USB lock around TOC/play/transport so the
