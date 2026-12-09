@@ -1,5 +1,14 @@
 # MDForge changelog
 
+## 1.8.31 (build 117) — reference-exact bar + locked size
+- Player bar follows the adjusted reference (003.png): four-key transport row
+  (prev / play / next / stop) with the A-B repeat key under the play key;
+  readout groups `TRACK`, tight `MIN:SEC` pair with the colon inside,
+  `FRAMES`, labels under each group, TOTAL TIME above the colon.
+- **Locked panel size** (452x108) plus an 860x560 window floor: resizing the
+  window shrinks the VU area only — the deck panel can never collapse or
+  overlap again (the 004.png regression).
+
 ## 1.8.30 (build 116) — deck-panel readout spacing per reference
 - Readout rebuilt as separate labelled columns — TRACK | MIN : SEC | FRAMES —
   with each label under its own digit group and TOTAL TIME above the colon,
