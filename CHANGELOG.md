@@ -1,5 +1,13 @@
 # MDForge changelog
 
+## 1.8.30 (build 116) — deck-panel readout spacing per reference
+- Readout rebuilt as separate labelled columns — TRACK | MIN : SEC | FRAMES —
+  with each label under its own digit group and TOTAL TIME above the colon,
+  matching the supplied deck-panel reference 1:1.
+- Two-row key grid like the reference: prev / play / next on top; stop,
+  A-B repeat and repeat-track below (A-B: press to mark A, again at B to loop;
+  repeat-track replays the current track instead of chaining).
+
 ## 1.8.29 (build 115) — DECK.svg deck-panel player bar
 - Player bar rebuilt in the vector deck-panel style you supplied (DECK.svg):
   dot-matrix title band, glyph transport buttons in rounded keys, and
