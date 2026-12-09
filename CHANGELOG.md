@@ -1,5 +1,13 @@
 # MDForge changelog
 
+## 1.8.32 (build 118) — pixel-measured deck panel
+- Player panel rebuilt as an absolute-positioned layout: every key, digit,
+  label and the slider placed by coordinate measured from the adjusted
+  reference (003.png), because SwiftUI auto-spacing kept inverting group
+  gaps. Pixel-measured gaps now match the reference within a few pixels
+  (TRACK→MIN 22px vs 20 target, SEC→FRAMES 19 vs 18, tight MIN:SEC colon).
+- Panel size stays locked; window floor unchanged.
+
 ## 1.8.31 (build 117) — reference-exact bar + locked size
 - Player bar follows the adjusted reference (003.png): four-key transport row
   (prev / play / next / stop) with the A-B repeat key under the play key;
