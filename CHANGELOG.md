@@ -1,5 +1,12 @@
 # MDForge changelog
 
+## 1.8.29 (build 115) — DECK.svg deck-panel player bar
+- Player bar rebuilt in the vector deck-panel style you supplied (DECK.svg):
+  dot-matrix title band, glyph transport buttons in rounded keys, and
+  seven-segment readouts — TRACK nn plus TOTAL TIME MIN:SEC:FRAMES — with the
+  artwork's labels, cyan segments on near-black.
+- Track number now tracked per play (position in the open album / library order).
+
 ## 1.8.28 (build 114) — recorded badge + deck-LCD player bar
 - **Recorded-to-disc badge**: your cd_icon artwork (bundled as recorded-icon.png)
   shows on an album card and on song rows once that song has been recorded to a
