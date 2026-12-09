@@ -72,3 +72,32 @@ their licenses so their sources remain obtainable from their own projects.
 
 Current release: **1.8.27 (build 113)** — universal (Intel + Apple Silicon); see Releases for the pack and manual.
 See [CHANGELOG.md](CHANGELOG.md) for the full version history.
+
+## Requesting UI changes (how to get exactly your design)
+
+**Reference format:** send a **PNG cropped to the component**, at the app's
+normal window zoom (2× Retina is fine). A PNG screenshot is ground truth —
+fonts, colours and spacing as you see them. Use **SVG only for embeddable
+vector chrome** (panel artwork, icons): its text/digits are outlines with
+placeholder values, so geometry still comes from the PNG. Avoid full-desktop
+screenshots and heavily annotated images.
+
+**Prompt that works (copy-paste):**
+
+```
+Match this reference pixel-for-pixel for the MDForge [component]:
+- Attached: PNG cropped to the component, app at normal zoom.
+- Keep ALL existing behaviour/controls; change only layout, spacing,
+  typography and colours.
+- Method: measure the PNG (pixel clusters), rebuild the component as an
+  absolute-coordinate layout in a locked-size panel, then re-capture my
+  build and diff the measured gaps against the reference; iterate until
+  every gap is within ±2 px. Report the measured numbers in your reply.
+- Don't touch other parts of the app. Bump version, pack, release as usual.
+```
+
+**Iteration loop:** send the cropped PNG → the change is measured, built and
+self-verified against your reference (gap numbers reported back) → if one
+element still differs, one line is enough: *"FRAMES label 2px left"*. The
+player panel is an absolute-coordinate layout, so single elements can be
+nudged by exact pixel values without a new image.
