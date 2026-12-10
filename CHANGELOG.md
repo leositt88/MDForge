@@ -1,5 +1,12 @@
 # MDForge changelog
 
+## 1.8.33 (build 119) — bar matched to the 005 reference
+- One bordered panel now contains the deck readout AND the VU grid (artwork
+  thumb stays outside the panel), compact ~96 pt height like the reference.
+- Four transport keys (A-B key removed from the bar; the A-B repeat engine
+  stays available), recessed slider box after FRAMES.
+- VU grid keeps its numeric scale row, zone colours, L/R badges and centre dot.
+
 ## 1.8.32 (build 118) — pixel-measured deck panel
 - Player panel rebuilt as an absolute-positioned layout: every key, digit,
   label and the slider placed by coordinate measured from the adjusted
