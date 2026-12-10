@@ -1,5 +1,18 @@
 # MDForge changelog
 
+## 1.8.36 (build 122) — Discogs web-info source
+- "Find Web Info" gains a Discogs source (official API). Enter a free personal
+  token in the dialog (discogs.com → Settings → Developers); lookups match
+  tracks release-side and fill artist / album / year / cover art.
+- Rate-limit friendly: one search call plus detail fetches for the top three
+  releases only; without a token the source returns nothing and says so.
+
+## 1.8.35 (build 121) — full song names + bar alignment
+- Library rows and the player-bar title use the full available width; names
+  that still don't fit scroll sideways (deck-style marquee) instead of "…".
+- Band title extends to the band-end line (VU start); artist stays right-aligned.
+- Slider knob tinted the same cyan as the transport buttons.
+
 ## 1.8.34 (build 120) — artwork card matched to reference
 - The card left of the player bar is now the reference's large mid-grey
   rounded card with a light note (placeholder state); real cover art fills

@@ -70,7 +70,7 @@ their licenses so their sources remain obtainable from their own projects.
 
 ## Version
 
-Current release: **1.8.27 (build 113)** — universal (Intel + Apple Silicon); see Releases for the pack and manual.
+Current release: **1.8.36 (build 122)** — universal (Intel + Apple Silicon); see Releases for the pack and manual.
 See [CHANGELOG.md](CHANGELOG.md) for the full version history.
 
 ## Requesting UI changes (how to get exactly your design)
