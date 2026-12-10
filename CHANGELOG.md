@@ -1,5 +1,10 @@
 # MDForge changelog
 
+## 1.8.34 (build 120) — artwork card matched to reference
+- The card left of the player bar is now the reference's large mid-grey
+  rounded card with a light note (placeholder state); real cover art fills
+  the same slot when a track with artwork plays.
+
 ## 1.8.33 (build 119) — bar matched to the 005 reference
 - One bordered panel now contains the deck readout AND the VU grid (artwork
   thumb stays outside the panel), compact ~96 pt height like the reference.
