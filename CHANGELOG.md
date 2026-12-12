@@ -1,5 +1,22 @@
 # MDForge changelog
 
+## 1.8.52 (build 138) — By-folder library, album artwork & auto-play fixes
+- Library "By folder" view: folder tiles fill the row; opening a folder shows only
+  its albums with an "All albums" back chip; drop an image on a tile to replace the
+  folder cover; Volume/Part/CD/Disc sub-folders merge into one album (plus a manual
+  right-click merge for any layout).
+- Whole-album artwork: "Apply to Album…" writes one image to every song of the album;
+  the web-results dialog gains "Apply to Album", which web-fills same-album songs by
+  title match only.
+- Database-only cleanup: remove a song, an album card or a whole folder section from
+  the library (confirm dialog; files on disk untouched).
+- Auto-play-next restored and hardened: cross-album end-of-track chaining on an
+  independent detector timer, with "EOF:" diagnostics in the Log panel.
+- Grid stability: album order freezes while web lookups are in flight; deterministic
+  tie-breaks in every sort mode.
+- NAS tab removed from the main app — NAS streaming is the separate MDForge Stream
+  web client / Android app.
+
 ## 1.8.36 (build 122) — Discogs web-info source
 - "Find Web Info" gains a Discogs source (official API). Enter a free personal
   token in the dialog (discogs.com → Settings → Developers); lookups match
